@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+.env
+.env.*
+!.env.example
+__pycache__
+*.pyc
+data/
+tests/
+evals/
+samples/
+AGENTS.md
+CLAUDE.md
+CONTEXT.md
+benchmark.md

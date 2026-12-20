@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOP Learning</title>
+  <link rel="stylesheet" href="style.css?v=21">
+</head>
+<body>
+  <div id="shell" class="shell">
+    <aside id="topbar" class="sidebar" hidden>
+      <div class="sidebar-top">
+        <div class="brand" data-action="home" role="button" tabindex="0">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              <path d="M9 7h6M9 11h4"/>
+            </svg>
+          </span>
+          <div>
+            <div class="brand-name">SOP Learning</div>
+            <div class="brand-org" id="brand-org"></div>
+          </div>
+        </div>
+        <nav id="nav" class="side-nav"></nav>
+      </div>
+      <div class="sidebar-foot">
+        <div id="who" class="user-card"></div>
+        <button data-action="logout" class="ghost small full">Log out</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <div id="alerts"></div>
+      <main id="app"></main>
+    </div>
+  </div>
+  <div id="busy" hidden>
+    <div class="busy-card">
+      <div class="spinner"></div>
+      <p id="busy-msg"></p>
+      <ul id="busy-steps"></ul>
+    </div>
+  </div>
+  <div id="modal-root" hidden></div>
+  <div id="toast" hidden></div>
+  <script src="app.js?v=21"></script>
+</body>
+</html>

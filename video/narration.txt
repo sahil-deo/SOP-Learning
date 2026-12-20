@@ -1,0 +1,37 @@
+When a company updates a procedure, the training usually starts over. Everyone sits through the whole course again, even when only a few rules changed.
+
+SOP Learning fixes that. It teaches each person what changed, plus anything they've forgotten, and skips what they already know.
+
+Let's start as an admin. Upload a procedure as text, Markdown, PDF or Word, give it a category, and publish.
+
+Gemini reads the document, splits it into small teachable concepts, then writes the questions and lessons for each one.
+
+Our expense policy becomes eight concepts, each tied to the original text.
+
+Later, the policy changes. The admin uploads version two, and the platform compares it with version one.
+
+Six concepts changed. Two didn't. The receipt limit, for example, dropped from fifty dollars to twenty-five.
+
+Admins can add a diagram to any concept, and refine it in plain English. Ask for the twenty-five dollar rule in green, and it updates.
+
+Now, the employee side. Jane already passed version one, so she keeps credit for what stayed the same. Her dashboard shows one thing to do next.
+
+First, a quick check on the two unchanged concepts. She remembers one, but slips on the approval rules, so that goes back into her course.
+
+Her update course has seven short lessons. Each one opens with exactly what changed, backed by a diagram.
+
+She can read it, or listen to the narration.
+
+And if something isn't clear, she can just ask. The live voice tutor answers from the procedure itself.
+
+Then she takes the assessment. Six of seven concepts pass. She misses spending limits.
+
+So instead of repeating the course, she gets one lesson, on the one concept she missed, and new questions when she retries.
+
+This time she passes, and she's fully up to date.
+
+Back on the admin side, that progress is already there: who's up to date, who needs help, and the history behind it.
+
+Under the hood, it runs on Google Cloud Run, with Firestore, Cloud Storage and Secret Manager. Gemini writes the content. Plain code does the grading, and decides what each person needs to learn.
+
+SOP Learning. Learn what changed. Skip what you know.
